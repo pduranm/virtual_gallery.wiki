@@ -1,10 +1,33 @@
-This is a project that involves Art, Technology and me.
+This is a project that involves Art + Technology.
 
 **Virtual Gallery** 
 
+_v.0.90_
+
+Previous version changes in HTML/CSS from artists/
+----
+- Camille Corot
+----
 
 _v.0.90_
-_v.0.90_
-_v.0.90_
-_v.0.90_
-_v.0.90_
+
+Previous version changes in HTML/CSS from artists/
+----
+- Charles F. Daubigny
+- Francisco de Goya
+- Leonardo Da Vinci
+- Eugène Delacroix
+- 
+----
+
+
+
+
+
+
+
+
+
+
+
+
