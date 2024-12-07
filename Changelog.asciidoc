@@ -9,7 +9,7 @@ Previous version changes in HTML/CSS from artists/
 - Camille Corot
 ----
 
-_v.0.90_
+_v.0.80_
 
 Previous version changes in HTML/CSS from artists/
 ----
@@ -17,10 +17,45 @@ Previous version changes in HTML/CSS from artists/
 - Francisco de Goya
 - Leonardo Da Vinci
 - Eugène Delacroix
-- 
+- Gustave Courbet
 ----
 
+_v.0.70_
 
+Previous version changes in HTML/CSS from artists/
+----
+- Charles F. Daubigny
+- Eugène Delacroix
+- Gustave Courbet
+----
+
+_v.0.50_
+
+Previous version changes in HTML/CSS from obras/
+----
+- Added obras/ from Leonardo collection
+----
+_v.0.30_
+
+Previous version changes in HTML/CSS from artists/
+----
+- Francisco de Goya
+- Leonardo Da Vinci
+----
+
+_v.0.20_
+
+Previous version changes in HTML/CSS from movimientos/realismo
+----
+- Movimiento Realismo cambiado HTML + CSS
+----
+
+_v.0.10_
+
+Previous version changes in HTML/CSS from main.html
+----
+- Main page HTML + CSS changed  and display grid.
+----
 
 
 
